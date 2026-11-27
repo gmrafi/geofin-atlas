@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Light Financial Intelligence Workspace (Primary Default) */
+  --bg-canvas: #F6F6F3;
+  --surface-primary: #FFFFFF;
+  --surface-secondary: #F2F3F0;
+  --surface-chart: #F7F7F4;
+  --surface-map: #F0F2F0;
+
+  --map-land: #DFE2DD;
+  --map-land-hover: #CFD4CE;
+  --map-land-nodata: #E9EBE7;
+  --map-adverse: #E5C8CA;
+  --map-adverse-hover: #D9B3B6;
+  --map-favorable: #C8DFD3;
+  --map-favorable-hover: #B4D3C3;
+  --map-stroke: #B8BEB7;
+
+  --text-primary: #262B30;
+  --text-secondary: #6B7070;
+  --text-muted: #858A85;
+  --text-inverse: #FFFFFF;
+
+  --border-primary: #E0E1DC;
+  --border-soft: #EAEBE7;
+  --border-strong: #CFD2CD;
+
+  --accent-primary: #262B30;
+  --accent-primary-hover: #3D4449;
+
+  --semantic-positive: #327C59;
+  --semantic-positive-soft: #EDF5F0;
+  --semantic-negative: #B4484F;
+  --semantic-negative-soft: #F9EFEF;
+  --semantic-warning: #A47739;
+  --semantic-warning-soft: #F8F3EA;
+  --series-neutral: #899198;
+}
+
+.dark {
+  /* Planned Dark Mode Alternative — True Dark Parity */
+  --bg-canvas: #171A1C;
+  --surface-primary: #24282A;
+  --surface-secondary: #2C3133;
+  --surface-chart: #1E2224;
+  --surface-map: #1B1F21;
+
+  --map-land: #32383B;
+  --map-land-hover: #3F474B;
+  --map-land-nodata: #292E31;
+  --map-adverse: #5C3538;
+  --map-adverse-hover: #6E3E42;
+  --map-favorable: #2C4A3B;
+  --map-favorable-hover: #355947;
+  --map-stroke: #4A5154;
+
+  --text-primary: #F0F1EF;
+  --text-secondary: #B3B9B6;
+  --text-muted: #858C89;
+  --text-inverse: #171A1C;
+
+  --border-primary: #414748;
+  --border-soft: #313638;
+  --border-strong: #565E60;
+
+  --accent-primary: #F0F1EF;
+  --accent-primary-hover: #D8DCDA;
+
+  --semantic-positive: #63AD83;
+  --semantic-positive-soft: #21342A;
+  --semantic-negative: #DC797C;
+  --semantic-negative-soft: #382527;
+  --semantic-warning: #CFA05E;
+  --semantic-warning-soft: #352E21;
+  --series-neutral: #8E979E;
+}
+
+@layer base {
+  html {
+    font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  button:not(:disabled),
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Range Input — Neutral Graphite */
+input[type="range"].geofin-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border-primary);
+  outline: none;
+}
+
+input[type="range"].geofin-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  border: 2px solid var(--surface-primary);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+  transition: transform 150ms ease;
+}
+
+input[type="range"].geofin-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].geofin-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  border: 2px solid var(--surface-primary);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #262B30 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}
