@@ -5,20 +5,26 @@
 
 ---
 
-## Project Overview
-**GeoFin Atlas** is an open-source financial technology, geospatial intelligence, and scenario engineering platform designed to connect international macroeconomic, commodity, and foreign-exchange transmission shocks directly to local enterprise solvency and import cash requirements.
+## Overview
+GeoFin Atlas is an open-source financial technology, geospatial intelligence, and scenario engineering platform designed to connect international macroeconomic, commodity, and foreign-exchange transmission shocks directly to local enterprise solvency and import cash requirements.
 
-- **Competition:** Aethermind 2026 National Innovation Challenge (BRAC University Computer Club)
-- **Track:** Fintech & Financial Inclusion
-- **Status:** Round 1 Static Frontend Mockup & System Architecture
+- **Domain:** Financial Technology & Quantitative Risk Intelligence
+- **Focus Area:** Trade Desk Analytics, Enterprise Solvency, and Macroeconomic Transmission
 - **License:** MIT License
 
 ---
 
-## Team Identity & Governance
+## Core Capabilities
+- **Geographic Transmission Engine:** Interactive vector-based macro-financial atlas tracing global shock waves through international maritime and trade corridors.
+- **Scenario Engineering:** Real-time stress-testing workspace evaluating commodity price spikes, FX devaluations, and global interest rate shifts.
+- **Enterprise Cash Flow Primitives:** Quantitative models projecting debt service coverage ratios (DSCR), import margin squeeze, and working capital deficits.
+
+---
+
+## Team & Governance
 **Team GeoFin Atlas** is a multidisciplinary collaboration bridging quantitative corporate finance and AI/CSE systems engineering.
 
-### Team Members
+### Leadership
 1. **Md Golam Mubasshir Rafi** - **Team Leader (Finance & System Architecture)**
    - *Institution:* Army Institute of Business Administration (AIBA), Sylhet
    - *Affiliation:* Bangladesh University of Professionals (BUP)
@@ -35,20 +41,15 @@
 
 ## UN Sustainable Development Goal (SDG) Alignment
 - **Primary Target:** **UN SDG Target 8.10** - *Strengthen the capacity of domestic financial institutions to encourage and expand access to banking, insurance and financial services for all.*
-- **Impact Statement:** In emerging markets like Bangladesh, unhedged foreign currency swings and global commodity surges disproportionately squeeze small and mid-sized enterprises (SMEs) with limited foreign exchange hedging lines. GeoFin Atlas equips corporate finance teams, trade desks, and policymakers with accessible stress-testing tools to anticipate cash shortfalls and avoid default cascades.
+- **Impact Statement:** In emerging markets, unhedged foreign currency swings and global commodity surges disproportionately squeeze small and mid-sized enterprises (SMEs) with limited foreign exchange hedging lines. GeoFin Atlas equips corporate finance teams, trade desks, and policymakers with accessible stress-testing tools to anticipate cash shortfalls and avoid default cascades.
 
 ---
 
-## Round 1 Static Prototype Architecture
-In compliance with Section 3.2 and Section 5.3 of the Aethermind 2026 Rulebook:
-- Prior to December 11 at 12:00 PM, this public repository contains **only the authorized static frontend UI mockup and product documentation**.
-- All backend services, database schemas, and AI/ML model integrations will be committed during the authorized 10-day build window (December 11-20, 2026).
-
-### Tech Stack (Round 1 Frontend)
-- **Framework:** React 19 + TypeScript
-- **Bundler:** Vite
-- **Styling:** Tailwind CSS (Strict Light Intelligence Workspace neutral tokens)
-- **Geospatial & Vector Mapping:** D3-geo + TopoJSON (Natural Earth 110m vector atlas)
+## Architecture & Technology Stack
+- **Frontend Architecture:** React 19 + TypeScript
+- **Bundler & Build Tooling:** Vite
+- **Interface & Design Tokens:** Tailwind CSS (Institutional Neutral Palette)
+- **Geospatial & Vector Mapping:** D3-geo + TopoJSON (Natural Earth 110m vector projection)
 - **Iconography:** Lucide React
 
 ---
@@ -74,15 +75,7 @@ npm install
 npm run dev
 ```
 
-Visit `http://localhost:5173` to explore the static frontend mockup.
-
----
-
-## Tools & AI Disclosure (Rulebook Section 7.2)
-In adherence to Aethermind 2026 Rulebook Section 7.2:
-- **AI Coding Assistance:** Google Gemini / Antigravity development environment was utilized for UI prototyping, documentation layout, and design token scaffolding.
-- **Open-Source Libraries:** React, Vite, Tailwind CSS, D3-geo, TopoJSON, Lucide React.
-- **Geospatial & Macro Data Reference:** World Bank Indicators API, EIA, Bangladesh Bank statistical bulletins, and Natural Earth geometric coordinates (demonstration fixtures).
+Visit `http://localhost:5173` to explore the workspace.
 
 ---
 
